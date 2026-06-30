@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0067/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0067/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上元始天尊說消殄蟲蝗經
+  date: '2015-08-28 23:35:34.874822'
+  source:
+    repository: kanripo
+    path: KR5a0067
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0067_000-HFL.yaml, hash: 'sha256:98fb231a2776d40ac65b001d7e9be417d7cf347a797328e64edc4b28519b9839'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0067_000-HFL.markers.yaml, hash: 'sha256:e2c498ba9763ee234521ffb006055fef6eae2c16358bd42942ae20250f2b10d4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0067_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 487
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:8a9d7f2f23a245d7356fd478524141c18274e88ecda58192d25f1b0e69253b2c
